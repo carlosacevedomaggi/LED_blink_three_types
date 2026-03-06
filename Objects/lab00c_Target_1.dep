@@ -1,0 +1,143 @@
+Dependencies for Project 'lab00c', Target 'Target_1': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (.\main.c)(0x68D42171)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/main.o -MMD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_memmap.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_gpio.h)(0x68C2FBBD)
+I (TivaWare\inc\hw_timer.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_pwm.h)(0x68C2FBBE)
+I (TivaWare\driverlib\sysctl.h)(0x68C2FBBD)
+I (TivaWare\driverlib\gpio.h)(0x68C2FBBC)
+I (TivaWare\driverlib\uart.h)(0x68C2FBBD)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+I (TivaWare\driverlib\systick.h)(0x68C2FBBD)
+I (TivaWare\driverlib\timer.h)(0x68C2FBBD)
+I (TivaWare\driverlib\pin_map.h)(0x68C2FBBD)
+I (TivaWare\driverlib\pwm.h)(0x68C2FBBD)
+I (TivaWare\utils\uartstdio.h)(0x68C2FBC0)
+I (st7735_driver\ST7735.h)(0x68C2FBAF)
+F (.\TivaWare\utils\uartstdio.c)(0x68C2FBC0)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/uartstdio.o -MMD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_memmap.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_uart.h)(0x68C2FBBE)
+I (TivaWare\driverlib\debug.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+I (TivaWare\driverlib\rom.h)(0x68C2FBBD)
+I (TivaWare\driverlib\rom_map.h)(0x68C2FBBD)
+I (TivaWare\driverlib\sysctl.h)(0x68C2FBBD)
+I (TivaWare\driverlib\uart.h)(0x68C2FBBD)
+I (TivaWare\utils\uartstdio.h)(0x68C2FBC0)
+F (.\TivaWare\driverlib\sysctl.c)(0x68CB7DA9)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/sysctl.o -MMD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_nvic.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_sysctl.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_flash.h)(0x68C2FBBD)
+I (TivaWare\driverlib\cpu.h)(0x68C2FBBC)
+I (TivaWare\driverlib\debug.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+I (TivaWare\driverlib\sysctl.h)(0x68C2FBBD)
+F (.\TivaWare\driverlib\uart.c)(0x68C2FBBD)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/uart.o -MMD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_memmap.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_sysctl.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_uart.h)(0x68C2FBBE)
+I (TivaWare\driverlib\debug.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+I (TivaWare\driverlib\uart.h)(0x68C2FBBD)
+F (.\TivaWare\driverlib\sysctl.h)(0x68C2FBBD)()
+F (.\TivaWare\driverlib\uart.h)(0x68C2FBBD)()
+F (.\TivaWare\driverlib\gpio.h)(0x68C2FBBC)()
+F (.\TivaWare\driverlib\gpio.c)(0x68C2FBBC)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/gpio.o -MMD)
+I (TivaWare\inc\hw_gpio.h)(0x68C2FBBD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_memmap.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_sysctl.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\driverlib\debug.h)(0x68C2FBBC)
+I (TivaWare\driverlib\gpio.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+F (.\compat_stubs.c)(0x68CB8C58)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/compat_stubs.o -MMD)
+I (D:\ARM\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123\TM4C123.h)(0x68CB76C7)
+I (D:\ARM\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123\TM4C123GH6PM.h)(0x68CB76C7)
+I (D:\ARM\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm4.h)(0x68CB4B4B)
+I (D:\ARM\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123\system_TM4C123.h)(0x68CB76C7)
+F (C:\Users\chickynice\Desktop\FreeRTOS\Source\include\event_groups.h)(0x68D3428D)()
+F (C:\Users\chickynice\Desktop\FreeRTOS\Source\include\FreeRTOS.h)(0x68D3428D)()
+F (C:\Users\chickynice\Desktop\FreeRTOS\Source\include\list.h)(0x68D3428D)()
+F (C:\Users\chickynice\Desktop\FreeRTOS\Source\include\queue.h)(0x68D3428D)()
+F (C:\Users\chickynice\Desktop\FreeRTOS\Source\include\semphr.h)(0x68D3428D)()
+F (C:\Users\chickynice\Desktop\FreeRTOS\Source\include\task.h)(0x68D3428D)()
+F (C:\Users\chickynice\Desktop\FreeRTOS\Source\include\timers.h)(0x68D3428D)()
+F (.\sources\FreeRTOSConfig.h)(0x68C2FBAF)()
+F (.\st7735_driver\ST7735.c)(0x68C2FBAF)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/st7735.o -MMD)
+I (TivaWare\inc\hw_memmap.h)(0x68C2FBBE)
+I (TivaWare\driverlib\fpu.h)(0x68C2FBBC)
+I (TivaWare\driverlib\gpio.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+I (TivaWare\driverlib\pin_map.h)(0x68C2FBBD)
+I (TivaWare\driverlib\rom.h)(0x68C2FBBD)
+I (TivaWare\driverlib\rom_map.h)(0x68C2FBBD)
+I (TivaWare\driverlib\ssi.h)(0x68C2FBBD)
+I (TivaWare\driverlib\sysctl.h)(0x68C2FBBD)
+I (st7735_driver\ST7735.h)(0x68C2FBAF)
+F (.\st7735_driver\ST7735.h)(0x68C2FBAF)()
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\ssi.c)(0x6834E94E)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/ssi.o -MMD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_memmap.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_ssi.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_sysctl.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\driverlib\debug.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+I (TivaWare\driverlib\ssi.h)(0x68C2FBBD)
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\ssi.h)(0x6834E94E)()
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\systick.c)(0x6834E94F)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/systick.o -MMD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_nvic.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\driverlib\debug.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+I (TivaWare\driverlib\systick.h)(0x68C2FBBD)
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\systick.h)(0x6834E94F)()
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\interrupt.c)(0x6834E94E)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/interrupt.o -MMD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_nvic.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\driverlib\cpu.h)(0x68C2FBBC)
+I (TivaWare\driverlib\debug.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\interrupt.h)(0x6834E94E)()
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\timer.c)(0x6834E94F)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/timer.o -MMD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_memmap.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_timer.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_sysctl.h)(0x68C2FBBE)
+I (TivaWare\driverlib\debug.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+I (TivaWare\driverlib\timer.h)(0x68C2FBBD)
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\timer.h)(0x6834E94F)()
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\cpu.c)(0x6834E94E)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/cpu.o -MMD)
+I (TivaWare\driverlib\cpu.h)(0x68C2FBBC)
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\cpu.h)(0x6834E94E)()
+F (.\cpu_shim_ac6.c)(0x68D41FCD)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/cpu_shim_ac6.o -MMD)
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\pwm.c)(0x6834E94E)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/pwm.o -MMD)
+I (TivaWare\inc\hw_ints.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_memmap.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_pwm.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_sysctl.h)(0x68C2FBBE)
+I (TivaWare\inc\hw_types.h)(0x68C2FBBE)
+I (TivaWare\driverlib\debug.h)(0x68C2FBBC)
+I (TivaWare\driverlib\interrupt.h)(0x68C2FBBC)
+I (TivaWare\driverlib\pwm.h)(0x68C2FBBD)
+F (D:\ece 485RTOS\Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM\TivaWare_C_Series-2.2.0.295\driverlib\pwm.h)(0x6834E94E)()
+F (RTE/Device/TM4C123GH6PM/startup_TM4C123.s)(0x680C12CD)(--target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -Wa,armasm,--pd,"__EVAL SETA 1"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-Wa,armasm,--pd,"__UVISION_VERSION SETA 543" -Wa,armasm,--pd,"TM4C123GH6PM SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ./objects/startup_tm4c123.o)
+F (RTE/Device/TM4C123GH6PM/system_TM4C123.c)(0x680C12CD)(-xc -std=gnu99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./TivaWare -I D:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/include -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/GCC/ARM_CM4F -I ./sources -I C:/Users/chickynice/Desktop/FreeRTOS/Source/portable/ARMClang -I ./st7735_driver -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/driverlib" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295/inc" -I "D:/ece 485RTOS/Fall 2025 ECE 48500-01 Embedded RTOS LEC - 9232025 - 1040 PM/TivaWare_C_Series-2.2.0.295"-I./RTE/_Target_1-ID:/ARM/ARM/CMSIS/6.2.0/CMSIS/Core/Include-ID:/ARM/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123-D__UVISION_VERSION="543" -DTM4C123GH6PM -D_RTE_ -DPART_TM4C123GH6PM-o ./objects/system_tm4c123.o -MMD)
+I (D:\ARM\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123\TM4C123.h)(0x68CB76C7)
+I (D:\ARM\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123\TM4C123GH6PM.h)(0x68CB76C7)
+I (D:\ARM\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm4.h)(0x68CB4B4B)
+I (D:\ARM\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123\system_TM4C123.h)(0x68CB76C7)

@@ -1,0 +1,266 @@
+Dependencies for Project 'freertos_demo', Target 'freertos_demo': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARM_Compiler_5.06u7
+F (.\sources\freertos_demo.c)(0x68374DDB)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\freertos_demo.o --omf_browse .\rvmdk\freertos_demo.crf --depend .\rvmdk\freertos_demo.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdbool.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdio.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdlib.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdarg.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\string.h)(0x5E8EE582)
+I (.\TivaWare\inc/hw_adc.h)(0x6834E950)
+I (.\TivaWare\inc/hw_can.h)(0x6834E950)
+I (.\TivaWare\inc/hw_comp.h)(0x6834E950)
+I (.\TivaWare\inc/hw_eeprom.h)(0x6834E950)
+I (.\TivaWare\inc/hw_gpio.h)(0x6834E950)
+I (.\TivaWare\inc/hw_hibernate.h)(0x6834E950)
+I (.\TivaWare\inc/hw_i2c.h)(0x6834E950)
+I (.\TivaWare\inc/hw_ints.h)(0x6834E950)
+I (.\TivaWare\inc/hw_memmap.h)(0x6834E950)
+I (.\TivaWare\inc/hw_nvic.h)(0x6834E950)
+I (.\TivaWare\inc/hw_pwm.h)(0x6834E950)
+I (.\TivaWare\inc/hw_ssi.h)(0x6834E950)
+I (.\TivaWare\inc/hw_sysctl.h)(0x6834E950)
+I (.\TivaWare\inc/hw_timer.h)(0x6834E950)
+I (.\TivaWare\inc/hw_types.h)(0x6834E950)
+I (.\TivaWare\inc/hw_uart.h)(0x6834E950)
+I (.\TivaWare\inc/hw_watchdog.h)(0x6834E950)
+I (.\TivaWare\driverlib/adc.h)(0x6834E94E)
+I (.\TivaWare\driverlib/can.h)(0x6834E94E)
+I (.\TivaWare\driverlib/comp.h)(0x6834E94E)
+I (.\TivaWare\driverlib/debug.h)(0x6834E94E)
+I (.\TivaWare\driverlib/eeprom.h)(0x6834E94E)
+I (.\TivaWare\driverlib/fpu.h)(0x6834E94E)
+I (.\TivaWare\driverlib/gpio.h)(0x6834E94E)
+I (.\TivaWare\driverlib/i2c.h)(0x6834E94E)
+I (.\TivaWare\driverlib/interrupt.h)(0x6834E94E)
+I (.\TivaWare\driverlib/pin_map.h)(0x6834E94E)
+I (.\TivaWare\driverlib/pwm.h)(0x6834E94E)
+I (.\TivaWare\driverlib/rom.h)(0x6834E94E)
+I (.\TivaWare\driverlib/ssi.h)(0x6834E94E)
+I (.\TivaWare\driverlib/sw_crc.h)(0x6834E94F)
+I (.\TivaWare\driverlib/sysctl.h)(0x6834E94F)
+I (.\TivaWare\driverlib/systick.h)(0x6834E94F)
+I (.\TivaWare\driverlib/timer.h)(0x6834E94F)
+I (.\TivaWare\driverlib/uart.h)(0x6834E94F)
+I (.\TivaWare\driverlib/watchdog.h)(0x6834E94F)
+I (.\st7735_driver\ST7735.h)(0x670DDFCF)
+I (.\TivaWare\utils/uartstdio.h)(0x6834E950)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\event_groups.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\timers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\task.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\queue.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\semphr.h)(0x680B9225)
+I (sources\led_task.h)(0x5F85F5E2)
+F (.\sources\led_task.c)(0x670BFD85)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\led_task.o --omf_browse .\rvmdk\led_task.crf --depend .\rvmdk\led_task.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdbool.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\TivaWare\inc/hw_memmap.h)(0x6834E950)
+I (.\TivaWare\inc/hw_types.h)(0x6834E950)
+I (.\TivaWare\driverlib/gpio.h)(0x6834E94E)
+I (.\TivaWare\driverlib/rom.h)(0x6834E94E)
+I (.\bspdrivers\rgbled.h)(0x5F85F5E2)
+I (.\bspdrivers\buttons.h)(0x5F85F5E2)
+I (.\TivaWare\utils/uartstdio.h)(0x6834E950)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdarg.h)(0x5E8EE582)
+I (sources\led_task.h)(0x5F85F5E2)
+I (sources\priorities.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\task.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\queue.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\semphr.h)(0x680B9225)
+F (.\sources\startup_rvmdk.S)(0x6835B58A)(--cpu Cortex-M4.fp.sp -g --apcs=interwork --pd "__MICROLIB SETA 1"-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"--pd "__UVISION_VERSION SETA 540"-o .\rvmdk\startup_rvmdk.o --depend .\rvmdk\startup_rvmdk.d)
+F (.\TivaWare\utils\ustdlib.c)(0x6834E950)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\ustdlib.o --omf_browse .\rvmdk\ustdlib.crf --depend .\rvmdk\ustdlib.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\TivaWare\driverlib/debug.h)(0x6834E94E)
+I (.\TivaWare\utils/ustdlib.h)(0x6834E950)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdarg.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\time.h)(0x5E8EE582)
+F (.\TivaWare\utils\uartstdio.c)(0x6834E950)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\uartstdio.o --omf_browse .\rvmdk\uartstdio.crf --depend .\rvmdk\uartstdio.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdbool.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdarg.h)(0x5E8EE582)
+I (.\TivaWare\inc/hw_ints.h)(0x6834E950)
+I (.\TivaWare\inc/hw_memmap.h)(0x6834E950)
+I (.\TivaWare\inc/hw_types.h)(0x6834E950)
+I (.\TivaWare\inc/hw_uart.h)(0x6834E950)
+I (.\TivaWare\driverlib/debug.h)(0x6834E94E)
+I (.\TivaWare\driverlib/interrupt.h)(0x6834E94E)
+I (.\TivaWare\driverlib/rom.h)(0x6834E94E)
+I (.\TivaWare\driverlib/rom_map.h)(0x6834E94E)
+I (.\TivaWare\driverlib/sysctl.h)(0x6834E94F)
+I (.\TivaWare\driverlib/uart.h)(0x6834E94F)
+I (.\TivaWare\utils/uartstdio.h)(0x6834E950)
+F (.\TivaWare\driverlib\rvmdk\driverlib.lib)(0x6834E94F)()
+F (.\third_party\FreeRTOS\Source\tasks.c)(0x680B9225)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\tasks.o --omf_browse .\rvmdk\tasks.crf --depend .\rvmdk\tasks.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdlib.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\string.h)(0x5E8EE582)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\task.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\timers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\stack_macros.h)(0x680B9225)
+F (.\third_party\FreeRTOS\Source\queue.c)(0x680B9225)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\queue.o --omf_browse .\rvmdk\queue.crf --depend .\rvmdk\queue.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdlib.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\string.h)(0x5E8EE582)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\task.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\queue.h)(0x680B9225)
+F (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\port.c)(0x680B9225)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\port.o --omf_browse .\rvmdk\port.crf --depend .\rvmdk\port.d)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\task.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+F (.\third_party\FreeRTOS\Source\list.c)(0x680B9225)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\list.o --omf_browse .\rvmdk\list.crf --depend .\rvmdk\list.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdlib.h)(0x5E8EE582)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+F (.\third_party\FreeRTOS\Source\portable\MemMang\heap_2.c)(0x680B9225)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\heap_2.o --omf_browse .\rvmdk\heap_2.crf --depend .\rvmdk\heap_2.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdlib.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\string.h)(0x5E8EE582)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\task.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+F (.\third_party\FreeRTOS\Source\timers.c)(0x680B9225)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\timers.o --omf_browse .\rvmdk\timers.crf --depend .\rvmdk\timers.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdlib.h)(0x5E8EE582)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\task.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\queue.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\timers.h)(0x680B9225)
+F (.\third_party\FreeRTOS\Source\event_groups.c)(0x680B9225)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\event_groups.o --omf_browse .\rvmdk\event_groups.crf --depend .\rvmdk\event_groups.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdlib.h)(0x5E8EE582)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\task.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\timers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\event_groups.h)(0x680B9225)
+F (.\third_party\FreeRTOS\Source\stream_buffer.c)(0x680B9225)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\stream_buffer.o --omf_browse .\rvmdk\stream_buffer.crf --depend .\rvmdk\stream_buffer.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\string.h)(0x5E8EE582)
+I (.\third_party\FreeRTOS\Source\include\FreeRTOS.h)(0x680B9225)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stddef.h)(0x5E8EE582)
+I (.\sources\FreeRTOSConfig.h)(0x5F85F5E2)
+I (.\third_party\FreeRTOS\Source\include\projdefs.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\portable.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\deprecated_definitions.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\portmacro.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\mpu_wrappers.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\task.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\list.h)(0x680B9225)
+I (.\third_party\FreeRTOS\Source\include\stream_buffer.h)(0x680B9225)
+F (.\bspdrivers\buttons.c)(0x5F85F5E2)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\buttons.o --omf_browse .\rvmdk\buttons.crf --depend .\rvmdk\buttons.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdbool.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (.\TivaWare\inc/hw_types.h)(0x6834E950)
+I (.\TivaWare\inc/hw_memmap.h)(0x6834E950)
+I (.\TivaWare\inc/hw_gpio.h)(0x6834E950)
+I (.\TivaWare\driverlib/sysctl.h)(0x6834E94F)
+I (.\TivaWare\driverlib/rom.h)(0x6834E94E)
+I (.\TivaWare\driverlib/rom_map.h)(0x6834E94E)
+I (.\TivaWare\driverlib/pin_map.h)(0x6834E94E)
+I (.\TivaWare\driverlib/gpio.h)(0x6834E94E)
+I (bspdrivers\buttons.h)(0x5F85F5E2)
+F (.\bspdrivers\rgbled.c)(0x5F85F5E2)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\rgbled.o --omf_browse .\rvmdk\rgbled.crf --depend .\rvmdk\rgbled.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdbool.h)(0x5E8EE582)
+I (.\TivaWare\inc/hw_types.h)(0x6834E950)
+I (.\TivaWare\inc/hw_memmap.h)(0x6834E950)
+I (.\TivaWare\inc/hw_timer.h)(0x6834E950)
+I (.\TivaWare\inc/hw_ints.h)(0x6834E950)
+I (.\TivaWare\driverlib/sysctl.h)(0x6834E94F)
+I (.\TivaWare\driverlib/rom.h)(0x6834E94E)
+I (.\TivaWare\driverlib/rom_map.h)(0x6834E94E)
+I (.\TivaWare\driverlib/pin_map.h)(0x6834E94E)
+I (.\TivaWare\driverlib/timer.h)(0x6834E94F)
+I (.\TivaWare\driverlib/gpio.h)(0x6834E94E)
+I (.\TivaWare\driverlib/interrupt.h)(0x6834E94E)
+I (bspdrivers\rgbled.h)(0x5F85F5E2)
+F (.\readme.txt)(0x5F85F5E2)()
+F (.\st7735_driver\ST7735.c)(0x670DDFC6)(-c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I .\sources -I .\TivaWare -I .\st7735_driver -I .\third_party\FreeRTOS\Source\portable\RVDS\ARM_CM4F -I .\third_party\FreeRTOS -I .\third_party\FreeRTOS\Source\include -I .\bspdrivers --c99-I"C:\Program Files (x86)\Keil_v5\ARM\RV31\INC"-I"C:\Program Files (x86)\Keil_v5\ARM\CMSIS\Include"-I"C:\Program Files (x86)\Keil_v5\ARM\INC\Luminary"-D__UVISION_VERSION="540" -Drvmdk -DPART_TM4C123GH6PM -DTARGET_IS_TM4C123_RB1-o .\rvmdk\st7735.o --omf_browse .\rvmdk\st7735.crf --depend .\rvmdk\st7735.d)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdio.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdint.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\stdbool.h)(0x5E8EE582)
+I (C:\Program Files (x86)\Keil_v5\ARM\ARM_Compiler_5.06u7\include\string.h)(0x5E8EE582)
+I (.\TivaWare\inc/hw_memmap.h)(0x6834E950)
+I (.\TivaWare\driverlib/fpu.h)(0x6834E94E)
+I (.\TivaWare\driverlib/gpio.h)(0x6834E94E)
+I (.\TivaWare\driverlib/interrupt.h)(0x6834E94E)
+I (.\TivaWare\driverlib/pin_map.h)(0x6834E94E)
+I (.\TivaWare\driverlib/rom.h)(0x6834E94E)
+I (.\TivaWare\driverlib/rom_map.h)(0x6834E94E)
+I (.\TivaWare\driverlib/ssi.h)(0x6834E94E)
+I (.\TivaWare\driverlib/sysctl.h)(0x6834E94F)
+I (st7735_driver\ST7735.h)(0x670DDFCF)

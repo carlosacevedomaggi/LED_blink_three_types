@@ -1,0 +1,15 @@
+.\rvmdk\rgb.o: bspdrivers\rgb.c
+.\rvmdk\rgb.o: C:\Keil\ARM\ARMCC\bin\..\include\stdint.h
+.\rvmdk\rgb.o: C:\Keil\ARM\ARMCC\bin\..\include\stdbool.h
+.\rvmdk\rgb.o: .\TivaWare\inc/hw_types.h
+.\rvmdk\rgb.o: .\TivaWare\inc/hw_memmap.h
+.\rvmdk\rgb.o: .\TivaWare\inc/hw_timer.h
+.\rvmdk\rgb.o: .\TivaWare\inc/hw_ints.h
+.\rvmdk\rgb.o: .\TivaWare\driverlib/sysctl.h
+.\rvmdk\rgb.o: .\TivaWare\driverlib/rom.h
+.\rvmdk\rgb.o: .\TivaWare\driverlib/rom_map.h
+.\rvmdk\rgb.o: .\TivaWare\driverlib/pin_map.h
+.\rvmdk\rgb.o: .\TivaWare\driverlib/timer.h
+.\rvmdk\rgb.o: .\TivaWare\driverlib/gpio.h
+.\rvmdk\rgb.o: .\TivaWare\driverlib/interrupt.h
+.\rvmdk\rgb.o: bspdrivers\rgb.h
